@@ -6,15 +6,15 @@ First clone the repository:
 $ git clone git@github.com:olinwc/pop-apportionment
 ```
 
-You can also create your own fork and clone that in which case you'd replace "olinwc" with your github username.
+You can also create your own fork and clone that in which case you'd replace _olinwc_ with your github username.
 
-Once you have the repository cloned all you have to do is compile main.cpp. If you are using g++ then it looks like:
+Once you have the repository cloned all you have to do is compile _main.cpp_. If you are using g++ then it looks like:
 
 ```
 $ g++ main.cpp
 ```
 
-This should create an a.exe or a.out file. Now all you have to do is execute that file from the command line via:
+This should create an _a.exe_ or _a.out_ file. Now all you have to do is execute that file from the command line via:
 
 ```
 $ ./a.exe
