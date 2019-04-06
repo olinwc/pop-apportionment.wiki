@@ -1,0 +1,1 @@
+The **Hamilton method** (also known as the Hare-Niemeyer method, Vinton's method, or the largest remainder method) is a method of apportionment. The name **Hamilton method** is used here, since Alexander Hamilton proposed the method for apportioning the House of Representatives in 1792.
