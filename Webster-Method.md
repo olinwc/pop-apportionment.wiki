@@ -1,0 +1,1 @@
+The **Webster method** (also known as the Sainte-Lague method) is a method of apportionment first proposed in the U.S. by Daniel Webster.
