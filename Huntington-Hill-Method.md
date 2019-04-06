@@ -1,0 +1,1 @@
+The **Huntington-Hill method** relies on the geometric mean to calculate the appropriate apportionment.
