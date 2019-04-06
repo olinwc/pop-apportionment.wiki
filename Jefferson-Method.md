@@ -1,0 +1,1 @@
+The **Jefferson method** is a method of apportionment developed by Thomas Jefferson and was the first apportionment method to be used by the United States House of Representatives.
