@@ -20,4 +20,4 @@ This should create an _a.exe_ or _a.out_ file. Now all you have to do is execute
 $ ./a.exe
 ```
 
-Then just follow the text prompts that pop up and you should be ready to run the code!
+Then just follow the text prompts that pop up and congratulations you are running the program!
