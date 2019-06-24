@@ -9,7 +9,9 @@ Assume Alabama has a population of 398,000 (_P_ = 398,000), Alaska has a populat
 First determine the amount of seats each state should theoretically get:
 
 Alabama: 398,000 / 90,000 = 4.42
+
 Alaska: 400,000 / 90,000 = 4.44
+
 Arkansas: 230,000 / 90,000 = 2.56
 
 First seats are awarded by whole number seats, so Alabama and Alaska each receive 4 seats while Arkansas receives 2 seats.
